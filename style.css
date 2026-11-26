@@ -837,3 +837,19 @@ header nav a[href="https://pf.kakao.com/_Xhxdxon"],
     letter-spacing:-0.07em !important;
   }
 }
+
+
+/* v47 additional subjects */
+.talk-card-disabled{
+  cursor:default !important;
+}
+.talk-card-disabled:hover{
+  transform:none !important;
+}
+.books article p{word-break:keep-all;}
+@media (min-width:1101px){
+  .books{
+    grid-template-columns:repeat(4, minmax(0,1fr)) !important;
+    align-items:stretch;
+  }
+}
